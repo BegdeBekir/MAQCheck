@@ -4,6 +4,10 @@
 
 **Who can add computer accounts to the domain: MachineAccountQuota, the SeMachineAccountPrivilege assignment on DCs, CreateChild ACEs on OUs, and the computers ordinary users already created.**
 
+![MAQCheck — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 A machine account is the missing piece in many AD attack chains: RBCD after relaying NTLM to LDAP, noPac,
 Kerberos relay, shadow credentials. By default every authenticated user may create ten of them
 (`ms-DS-MachineAccountQuota` = 10, `SeMachineAccountPrivilege` granted to Authenticated Users on the DCs).
